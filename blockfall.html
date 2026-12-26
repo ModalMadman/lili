@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
-<title>Les blocs</title>
+<title>Blockfall</title>
 <style>
 /* Layout idea: a blueprint sheet. The well is drawn as a ruled plan, blocks are chalk outlines with a solid core. One column, title block on top, controls at thumb height. Single theme by choice. */
 :root{
@@ -100,7 +100,7 @@ button:focus-visible{outline:2.5px solid var(--chalk);outline-offset:2px}
 @media (max-height:640px){ .help{display:none} h1{font-size:24px} .pad button{min-height:46px} }
 </style>
 <link rel="stylesheet" href="kit.css">
-<script src="kit.js"></script>
+<script src="who.js"></script><script src="kit.js"></script>
 <script>
 /* Keeps the game in progress when the game or the app is closed. */
 {let take=null;const K='blockfall-now';
@@ -112,7 +112,7 @@ window.claude={hot:{snapshot:f=>{take=f},ready:start=>{let d={};try{d=JSON.parse
 <body>
 <div class="app">
   <header>
-    <h1>Les blocs</h1>
+    <h1>Blockfall</h1>
     <div class="hbtns">
       <button class="pause" id="reset" type="button" data-rail="rare">Reset</button>
       <button class="pause" id="pause" type="button" data-rail="rare">Pause</button>
@@ -131,7 +131,7 @@ window.claude={hot:{snapshot:f=>{take=f},ready:start=>{let d={};try{d=JSON.parse
       <canvas id="board" aria-label="Playing field"></canvas>
       <div class="banner" id="banner" aria-live="polite"></div>
       <div class="over" id="over">
-        <h2 id="over-title">Les blocs</h2>
+        <h2 id="over-title">Blockfall</h2>
         <p id="over-text">Fill a row to clear it. The stack must not reach the top.</p>
         <button type="button" id="over-btn">Start</button>
         <button type="button" id="over-btn2" class="ghost" hidden>Keep playing</button>
@@ -439,7 +439,7 @@ window.claude={hot:{snapshot:f=>{take=f},ready:start=>{let d={};try{d=JSON.parse
       $('over-text').textContent = 'Score ' + S.score + ' · level ' + S.level;
       $('over-btn').textContent = 'Resume';
     } else {
-      $('over-title').textContent = 'Les blocs';
+      $('over-title').textContent = (window.KIT && KIT.who.blocs) || 'Blockfall';
       $('over-text').textContent = 'Fill a row to clear it. The stack must not reach the top.' + (best ? ' Best ' + best + '.' : '');
       $('over-btn').textContent = 'Start';
     }
@@ -576,6 +576,7 @@ window.claude={hot:{snapshot:f=>{take=f},ready:start=>{let d={};try{d=JSON.parse
   }
 
   // Pat's one tip, the first time she starts a game
+  if (window.KIT && KIT.who.blocs) { document.title = document.querySelector('h1').textContent = $('over-title').textContent = KIT.who.blocs; }
   function tip(){ if (window.KIT && KIT.lang !== 'en') KIT.pat('Pèse sur Lâche-la, pis la pièce descend jusqu’en bas d’un coup.', 'bf-drop'); }
   $('over-btn').addEventListener('click', function(){
     if (confirmReset){ confirmReset = false; S.paused = false; }
