@@ -1,7 +1,7 @@
 /* Shared by every game: the look (day or night), the language, and French words for the games written in English. */
 {
 // whose arcade this is. The two arcades are the same package; only this line, and the names in the words, differ.
-const WHO = {"id": "lili", "call": "Lili", "hand": "right", "store": "lili:", "mot": true, "icon": ["la fleur blanche", "the white flower"], "fr": true};
+const WHO = {"id": "lili", "call": "Lili", "hand": "right", "store": "lili:", "mot": true, "icon": ["la fleur blanche", "the white flower"], "fr": true, "pro": true};
 // both arcades live at the same address, so the second one keeps its saved games under its own names
 if (WHO.store) { const P = Storage.prototype, g = P.getItem, s = P.setItem, r = P.removeItem; P.getItem = function (k) { return g.call(this, WHO.store + k); }; P.setItem = function (k, v) { s.call(this, WHO.store + k, v); }; P.removeItem = function (k) { r.call(this, WHO.store + k); }; }
 const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
