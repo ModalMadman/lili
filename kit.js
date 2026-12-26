@@ -1,7 +1,7 @@
 /* Shared by every game: the look (day or night), the language, and French words for the games written in English. */
 {
 // whose arcade this is. The two arcades are the same package; only this line, and the names in the words, differ.
-const WHO = {"id": "lili", "call": "Lili", "hand": "right", "store": "lili:", "mot": true, "fr": true};
+const WHO = {"id": "lili", "call": "Lili", "hand": "right", "store": "lili:", "mot": true, "icon": ["la fleur blanche", "the white flower"], "fr": true};
 // both arcades live at the same address, so the second one keeps its saved games under its own names
 if (WHO.store) { const P = Storage.prototype, g = P.getItem, s = P.setItem, r = P.removeItem; P.getItem = function (k) { return g.call(this, WHO.store + k); }; P.setItem = function (k, v) { s.call(this, WHO.store + k, v); }; P.removeItem = function (k) { r.call(this, WHO.store + k); }; }
 const get = (k, d) => { try { return localStorage.getItem(k) || d; } catch (e) { return d; } };
@@ -26,7 +26,7 @@ const FR = {
   'Fill': 'Noircis', 'Cross': 'Fais un X', 'Puzzles': 'Choisis une grille', 'Next puzzle': 'La suivante', 'Solved!': 'Réussi !', 'Random shapes': 'Formes au hasard', 'Random': 'Au hasard', 'New random': 'Une autre au hasard', 'Mixed': 'Mélangées', 'Symmetric only': 'Symétriques', 'Asymmetric only': 'Asymétriques',
   'Tap a square to mark it, or drag to mark a line.': 'Pèse sur une case pour la marquer.',
   'Easy': 'Facile', 'Medium': 'Moyen', 'Hard': 'Difficile', 'Time': 'Temps', 'Dig': 'Creuse', 'Flag': 'Drapeau', 'Mine struck': 'Une mine !',
-  'Tap to dig, hold to flag. Tap a number to clear around it once its mines are flagged.': 'Pèse pour creuser, garde ton bâton sur la case pour un drapeau.',
+  'Tap to dig, hold to flag. Tap a number to clear around it once its mines are flagged.': 'Pèse pour creuser, garde ton doigt sur la case pour un drapeau.',
   'Tap to flag, hold to dig. Tap a number to clear around it once its mines are flagged.': 'Pèse pour un drapeau.',
   'Score': 'Points', 'Lines': 'Lignes', 'Level': 'Niveau', 'Next': 'Suivante', 'Best': 'Record', 'Drop': 'Lâche-la', 'Reset': 'Recommence', 'Pause': 'Pause', 'Resume': 'Continue',
   'Start': 'Commence', 'Start over': 'Recommence', 'Start over?': 'Tu recommences ?', 'No, keep playing': 'Non, je continue', 'Yes, start over': 'Oui, efface', 'Keep playing': 'Continue', 'Paused': 'Pause', 'Stacked out': 'C’est plein !', 'Play again': 'Rejoue',

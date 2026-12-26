@@ -207,13 +207,13 @@ const P = {
   minesweeper: ['Lili, ouvre toutes les cases sans peser sur une mine.', [
     'Choisis « Creuse », pis pèse sur une case pour l’ouvrir. La première est jamais dangereuse.',
     'Un chiffre dit combien de mines se cachent dans les 8 cases autour.',
-    'Quand tu sais où est une mine, garde ton bâton sur la case jusqu’à ce qu’un drapeau sorte. Ou choisis « Drapeau », pis pèse sur la case.',
+    'Quand tu sais où est une mine, garde ton doigt sur la case jusqu’à ce qu’un drapeau sorte. Ou choisis « Drapeau », pis pèse sur la case.',
     'Un drapeau empêche d’ouvrir la case. Pour l’enlever, fais la même affaire.',
     'Quand un chiffre a tous ses drapeaux, pèse dessus pour ouvrir les autres cases autour.',
     'Si tu pèses sur une mine, « Continue » te laisse finir ta partie.',
     'Commence par Facile.']],
   blockfall: ['Lili, remplis des rangées complètes avec les pièces qui tombent.', [
-    'Mets ton bâton sur le jeu pis glisse : la pièce te suit. A t’attend tant que tu la tiens.',
+    'Mets ton doigt sur le jeu pis glisse : la pièce te suit. A t’attend tant que tu la tiens.',
     'Glisse vers le bas pour la descendre.',
     'Donne un p’tit coup sur le jeu pour tourner la pièce.',
     'Les pitons font la même affaire. « Lâche-la » envoye la pièce jusqu’en bas d’un coup.',
@@ -221,7 +221,7 @@ const P = {
     'Une rangée pleine s’efface pis te donne des points.',
     'Le jeu finit quand la pile touche en haut. « Pause » l’arrête un boutte.']],
   '2048': ['Lili, colle les tuiles ensemble jusqu’à 2048.', [
-    'Glisse ton bâton vers la gauche, la droite, le haut ou le bas. Toutes les tuiles glissent de ce bord-là.',
+    'Glisse ton doigt vers la gauche, la droite, le haut ou le bas. Toutes les tuiles glissent de ce bord-là.',
     'Deux tuiles pareilles qui se touchent se collent : 2 pis 2 font 4, 4 pis 4 font 8.',
     'Une nouvelle tuile arrive après chaque coup.',
     'Un truc : garde ta plus grosse tuile dans un coin.',
@@ -242,7 +242,7 @@ const P = {
   yum: ['Lili, brasse les dés pis fais plus de points que Ginette.', [
     'Pèse sur « Brasse ». Pèse sur les dés que tu veux garder, pis brasse les autres. T’as trois coups par tour.',
     'Après ça, écris tes points sur une ligne. Chaque ligne sert une fois. Les points que ça donne sont en bleu pâle.',
-    'Pèse sur la ligne, pis encore dessus pour l’écrire. Comme ça, un coup de bâton de travers compte pas.',
+    'Pèse sur la ligne, pis encore dessus pour l’écrire. Comme ça, un coup de doigt de travers compte pas.',
     'De As à Six, tu comptes juste les dés de ce chiffre-là. À 63 points, t’as 35 de plus.',
     'Brelan, trois pareils ; carré, quatre pareils : tu comptes tous les dés. Main pleine, trois pareils pis deux pareils : 25.',
     'Petite suite, quatre de suite : 30. Grande suite, cinq de suite : 40. Yum, cinq pareils : 50. Chance, tous les dés.',
