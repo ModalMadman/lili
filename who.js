@@ -1,20 +1,29 @@
-/* Whose arcade this is. Everything personal is here; the icons and the two manifests are the only other files that differ.
+/* Whose arcade this is. Everything personal is here and in the files named here; the icons and the two manifests are the only other files that differ.
    Do not change store or cache: her saved games are kept under those names. */
 self.WHO = {
-  id: "lili",
-  call: "Lili",
-  title: "L'arcade à Lili",
-  sign: "L’arcade à Lili",
+  // the animal of Chacun son coin
+  beast: { name: "Willi", she: true, face: "willi-tete.webp", whole: "willi.webp" },
+  id: "pat",
+  call: "Pat",
+  title: "Arcade",
+  sign: "Arcade",
   hand: "right",
-  lang: "fr",
-  fr: true,
+  lang: "en",
+  frGames: ["crapette"],
+  m: true,
   touch: "doigt",
-  store: "lili:",
-  cache: "lili-",
-  mot: true,
+  easy: false,
+  walk: false,
   pro: true,
-  blocs: "Les blocs",
-  shelf: ["Les casse-têtes à Lili", "Lili’s puzzles"],
-  news: ["J’t’ai fait une arcade, Lili. Bon jeu !", "Have fun, Lili!"],
-  icon: ["la fleur blanche", "the white flower"]
+  by: "",
+  store: "pat:",
+  cache: "pat-",
+  mot: true,
+  shelf: ["Tes casse-têtes", "Your puzzles"],
+  news: ["Choisis ton jeu.", "Choose your game."],
+  icon: ["Willi", "Willi"],
+  iconv: 3,
+  files: ["willi.webp", "willi-cligne.webp", "willi-tete.webp"],
+  // Willi is there every day
+  pet: { img: ["willi.webp", "willi-cligne.webp"], shape: 1.27, always: true }
 };
